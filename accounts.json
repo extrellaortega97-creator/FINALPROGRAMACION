@@ -1,0 +1,43 @@
+{
+  "accounts": [
+    {
+      "account_id": "1001",
+      "name": "Estrella Ortega",
+      "pin_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "balance": 5000.5,
+      "history": [
+        {
+          "type": "deposit",
+          "amount": 1500.5,
+          "date": "2025-11-22 17:37:28",
+          "note": "Inicial"
+        },
+        {
+          "type": "deposit",
+          "amount": 2000.0,
+          "date": "2025-11-22 18:00:02",
+          "note": "Depósito desde la interfaz"
+        },
+        {
+          "type": "withdraw",
+          "amount": 3500.0,
+          "date": "2025-11-22 18:11:42",
+          "note": "Retiro desde la interfaz"
+        },
+        {
+          "type": "deposit",
+          "amount": 5000.0,
+          "date": "2025-11-22 18:11:52",
+          "note": "Depósito desde la interfaz"
+        }
+      ]
+    },
+    {
+      "account_id": "1002",
+      "name": "Alderir Portugal",
+      "pin_hash": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+      "balance": 200.0,
+      "history": []
+    }
+  ]
+}
